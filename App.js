@@ -2,6 +2,7 @@ import React from 'react';
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 
 export default function App() {
+  
   return (
     <View style={styles.container}>
       <Text style={styles.title}>REBU Delivery</Text>
@@ -46,3 +47,4 @@ const styles = StyleSheet.create({
     color: '#94a3b8',
   },
 });
+
